@@ -1,0 +1,39 @@
+.clothPapers{gap:8px;margin-bottom:12px}
+.clothPapers button{min-width:0;padding:5px;gap:6px}
+.clothPapers button img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:4px;filter:none;box-shadow:0 1px 5px #48362c24}
+.clothPapers button[aria-pressed=true]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.libraryBar:has(.clothLink){display:grid;grid-template-columns:1fr 1fr}
+.libraryBar .clothLink{grid-column:1/-1;justify-content:center;background:#f4ece6;color:#784e65}
+.libraryBar .clothLink.on{border-color:#a76b81;background:#f4e2e8}
+#gallery .clothTile{min-height:91px}
+#gallery .clothTile img{object-fit:contain;height:65px}
+body[data-theme="6"]{
+ background-color:#d1cabb;
+ background-image:
+   radial-gradient(ellipse at 23% 13%,#fff6df8c,transparent 56%),
+   linear-gradient(132deg,transparent 40%,#5246363e),
+   url(cloth-desk.webp);
+ background-size:cover,cover,384px 384px;
+}
+body[data-theme="6"]:before{
+ background:radial-gradient(ellipse at 60% 90%,#6c625536,transparent 58%),linear-gradient(112deg,#fff8e96b,transparent 40%,#6d655726);
+}
+body[data-theme="6"] :is(#binding,#lid){
+ background:
+   repeating-linear-gradient(0deg,#4c3a2c16 0 1px,transparent 1px 3px,#f3d6aa38 3px 4px),
+   repeating-linear-gradient(90deg,#4d412f2c 0 1px,transparent 1px 4px,#f6e6ca36 4px 6px),
+   #b19a80;
+}
+body[data-theme="6"] :is(#binding,#lid):before{border:2px dashed #f4e6cff0}
+body[data-theme="6"] #lid{color:#fff7e6;text-shadow:0 1px #644c3c}
+body[data-theme="6"] #lid img{width:78%;height:auto;aspect-ratio:500/365;object-fit:cover;border:5px solid #eadcc0;box-shadow:2px 4px 12px #34251850;transform:rotate(-2deg)}
+body[data-theme="6"] #lid:after{right:29px;width:25px;background:repeating-linear-gradient(0deg,#a78375 0 3px,#bc9a88 3px 7px)}
+body[data-theme="6"] #ribbon{background:repeating-linear-gradient(90deg,#a1a08f 0 2px,#b0ae9d 2px 4px)}
+body[data-theme="6"] #spine i{background:linear-gradient(#5e4841,#b68870 20%,#ffe2c2 37%,#bc9a83 56%,#715846 85%,#c29b7d)}
+.collection[data-k="6"]{grid-column:span 2}
+.collection[data-k="6"] .mini{background:repeating-linear-gradient(90deg,#f7eee644 0 2px,transparent 2px 4px),#dfd6c5}
+.collection[data-k="6"] .diecut{left:56%}
+.clothGroups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:10px 0 4px}
+.clothGroups button{font-size:12px;padding:8px 3px;border:1px solid #e5d8d3;background:#fbf5ec}
+.clothGroups button[aria-pressed="true"]{color:#705461;background:#efe0dc;border-color:#b9919b}
+@media(max-width:800px){.clothGroups button{min-height:38px}.collection[data-k="6"]{grid-column:1/-1}}

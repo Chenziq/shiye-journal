@@ -1,0 +1,15 @@
+@font-face{font-family:MaShanZheng;src:url(MaShanZheng.ttf)}
+@font-face{font-family:LongCang;src:url(LongCang.ttf)}
+@font-face{font-family:ZhiMangXing;src:url(ZhiMangXing.ttf)}
+.fontsHand{display:grid;gap:6px;margin:8px 0 12px}
+.fontsHand button{border:1px solid var(--soft);display:grid;grid-template-columns:72px 1fr;width:100%;min-width:0;padding:8px;text-align:left;font-size:12px}
+.fontsHand button span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:23px;line-height:1.3}
+.fontsHand button.on,.packs button.on{background:var(--soft);border-color:var(--accent);color:var(--accent)}
+.fontsOther{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px}.fontsOther button{padding:6px 8px;font-size:12px;border:1px solid var(--soft)}
+.packs{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:5px 0}
+.packs button{font-size:12px;border:1px solid var(--soft);padding:9px 1px}
+#gallery{margin-top:10px}#gallery img{height:67px}#gallery button{overflow:hidden}#writing{font-size:23px;line-height:1.55}
+@media(max-width:800px){.fontsHand{grid-template-columns:1fr 1fr}.fontsHand button{display:block;max-width:100%;overflow:hidden}.fontsHand button span{font-size:21px}.packs button{min-height:40px}#gallery img{height:60px}}
+
+@font-face{font-family:Xiaolai;src:url(Xiaolai.ttf)}
+@font-face{font-family:LiuJianMaoCao;src:url(LiuJianMaoCao.ttf)}

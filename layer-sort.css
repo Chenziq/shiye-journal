@@ -1,0 +1,50 @@
+.layerHint{margin:4px 0 11px}
+.layerRow{display:grid;grid-template-columns:32px minmax(0,1fr) 39px 39px;gap:3px;align-items:center;border-bottom:1px solid #786e5a22;min-height:39px}
+.layerRow>.list{min-width:0;justify-content:flex-start;margin:0;padding-inline:5px}
+.layerRow>button{padding-inline:4px}
+.layerRow .layerGrip{display:grid;place-items:center;min-width:31px;min-height:38px;color:var(--accent);cursor:grab;touch-action:none}
+.layerGrip span{width:12px;height:17px;pointer-events:none;background:radial-gradient(circle,currentColor 1.15px,transparent 1.4px) 0 0/6px 6px;opacity:.8}
+.layerSorting{overflow-anchor:none}
+.layerSorting .layerGrip{cursor:grabbing}
+.layerSource{background:var(--soft);opacity:.55}
+.layerDropLine{position:fixed;z-index:95;pointer-events:none;height:3px;border-radius:3px;background:var(--accent);transform:translateY(-1.5px)}
+.layerDropLine::before{content:'';position:absolute;left:0;top:-3px;width:9px;height:9px;border-radius:50%;background:inherit}
+@media(pointer:coarse),(max-width:800px){.layerRow{min-height:44px;grid-template-columns:44px minmax(0,1fr) 44px 44px}.layerRow .layerGrip{width:44px;min-height:44px}}
+#panel:has(#layerStack){--layer-touch:33px}
+.layerControls{display:flex;gap:5px;align-items:center;margin:3px 0}
+.layerControls button{border:1px solid var(--soft)}
+.layerControls span{margin-right:auto}
+.layerRow{grid-template-columns:31px minmax(0,1fr) repeat(3,var(--layer-touch));gap:2px}
+.layerRow:has(.layerPick){grid-template-columns:40px minmax(0,1fr)}
+.layerRow>.list{gap:6px;min-height:42px;overflow:hidden}
+.layerRow>.list .layerThumbnail{display:grid;place-items:center;width:33px;height:29px;flex:0 0 33px;object-fit:contain;background:#f4eee1;border:1px solid #84745624;border-radius:5px;overflow:hidden}
+.layerSymbol{font:15px Kai,serif}
+.layerName{min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.layerName small{display:block;font-size:10px;color:var(--accent);line-height:13px}
+.layerPick{height:42px}
+.layerPick span{width:18px;height:18px;border:1px solid var(--accent);border-radius:5px;color:transparent;text-align:center}
+.layerPick[aria-pressed=true] span{color:white;background:var(--accent)}
+.layerChecked{background:var(--soft)}
+@media(pointer:coarse),(max-width:800px){
+ #panel:has(#layerStack){--layer-touch:44px}
+ .layerRow{grid-template-columns:44px minmax(0,1fr) repeat(3,var(--layer-touch))}
+ .layerRow:has(.layerPick){grid-template-columns:44px minmax(0,1fr)}
+ .layerRow>button{min-height:44px}
+}
+.groupSize{padding-inline:8px;font-size:12px;color:var(--accent);white-space:nowrap}
+#layerStack .layerRow .layerThumbnail{object-fit:contain}
+.groupHeader{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;align-items:center;gap:4px;margin:7px 0 3px;padding:3px;background:var(--soft);border-radius:8px}
+.groupHeader .groupLabel{display:flex;justify-content:space-between;min-width:0;text-align:left}
+.groupLabel strong{overflow:hidden;text-overflow:ellipsis}
+.groupLabel small{font-size:11px;flex:none}
+.groupHeader.activeGroup{outline:1px solid var(--accent)}
+@media(pointer:coarse),(max-width:800px){.groupHeader{grid-template-columns:44px minmax(0,1fr) 44px}.groupHeader button{min-height:44px}}
+#props .groupSize{min-width:0;max-width:168px;overflow:hidden;text-overflow:ellipsis}
+#props:has(.groupSize)>button{flex:none}
+@media(max-width:800px){#props .groupSize{max-width:27vw}#props:has(.groupSize)>button{min-height:42px}}
+.groupHeader{grid-template-columns:27px 29px minmax(0,1fr) 29px 29px 29px;gap:2px}
+.groupHeader button{padding-inline:4px}
+.groupHeader .layerGrip{height:37px;cursor:grab;touch-action:none;color:var(--accent)}
+.groupHeader .layerGrip span{display:block}
+.groupLabel{gap:4px}
+@media(pointer:coarse),(max-width:800px){.groupHeader{grid-template-columns:38px 35px minmax(0,1fr) 40px 40px 40px}.groupHeader .layerGrip{height:44px}}

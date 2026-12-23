@@ -1,0 +1,19 @@
+#inkbar:not(:empty){z-index:9;max-width:calc(100vw - 22px);padding:6px}
+.inkControls{width:274px;max-width:100%}
+.inkActions,.inkPresetRow{display:flex;align-items:center;gap:5px}
+.inkActions>select{flex:1}
+#inkbar select{min-width:0;background:#fffcf4;border-color:var(--soft)}
+#inkbar input[type=color]{width:38px;min-width:38px}
+.inkSettings summary{cursor:pointer;padding:8px 7px 4px;color:var(--accent)}
+.inkSettings[open]{max-height:46dvh;overflow:auto}
+#brushSample{display:block;margin:5px auto;background:#f6efe2;border-radius:6px}
+.inkSetting{display:grid;grid-template-columns:3em 1fr 3em;align-items:center;gap:5px;padding:5px;font-size:13px}
+#inkbar .inkSetting input{width:100%;margin:0}
+.inkSetting output{text-align:right}
+.brushSwatches{display:flex;justify-content:space-between;gap:4px;margin:6px 2px}
+.brushSwatches button{width:32px;height:28px;border:1px solid #39372c20;background:var(--ink);padding:0}
+.inkPresetRow{padding:4px}
+@media(max-width:800px){.inkActions button,.inkActions select{min-height:44px}.inkControls{width:285px}}
+.inkActions>[title="橡皮擦"],.inkActions>[title="切回画笔"]{min-width:42px;font-size:12px}
+.inkActions>[title="橡皮擦"]{padding-inline:5px}
+@media(max-width:800px){.inkControls{width:320px}.inkActions>[title="橡皮擦"],.inkActions>[title="切回画笔"]{min-height:44px}}
